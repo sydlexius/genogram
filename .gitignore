@@ -30,3 +30,11 @@ dist-ssr
 
 # Orchestrate session checkpoint (machine-local, transient; never committed)
 /SESSION-STATE.md
+
+# Gortex code-intelligence output (machine-local; `gortex init` regenerates it)
+.claude/skills/generated/
+.agents/skills/gortex-*/
+.github/skills/gortex-*/
+.opencode/skills/gortex-*/
+/opencode.json
+/AGENTS.md
