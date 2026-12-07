@@ -38,3 +38,9 @@ dist-ssr
 .opencode/skills/gortex-*/
 /opencode.json
 /AGENTS.md
+
+# Agent-local working state (per-machine; never shared)
+/.claude/settings.local.json
+/.claude/worktrees/
+/.claude/memory-*.json
+/.claude/memory-*.json.bak-*
