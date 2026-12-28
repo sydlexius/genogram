@@ -18,7 +18,7 @@
     "zustand": "^5.1.1"
   },
   "optionalDependencies": {
-    "@rolldown/binding-linux-x64-gnu": "1.5.1",
+    "@rolldown/binding-linux-x64-gnu": "1.6.0",
     "@rolldown/binding-linux-x64-musl": "1.6.0",
     "lightningcss-linux-x64-gnu": "1.33.0",
     "lightningcss-linux-x64-musl": "1.33.0"
